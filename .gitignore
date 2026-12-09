@@ -7,3 +7,7 @@ coverage/
 logs/
 uploads/
 .vercel/
+.env
+.env.*
+!.env.example
+node_modules/
