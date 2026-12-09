@@ -14,7 +14,7 @@ import { Routes, Route } from 'react-router-dom'
 import ErrorBoundary from './components/ErrorBoundary'
 import Crash from './pages/Crash'
 import Register from './pages/Register'
-import Aiassistant from "./components/Aiassistant";
+import AIassistant from "./components/AIassistant";
 //import Login from './pages/login'
 const App = () => {
   
@@ -33,7 +33,7 @@ const App = () => {
           <Route path="/Crash" element={<Crash/>}/>
           <Route path="/Register" element={<Register/>}/>
           <Route path="/login" element ={<Login/>}/>
-          <Route path="/ai-assistant" element={<Aiassistant />} />
+          <Route path="/ai-assistant" element={<AIassistant />} />
         </Routes>
         </ErrorBoundary>
         {/* <Counter/> */}
