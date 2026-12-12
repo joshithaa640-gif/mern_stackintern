@@ -9,7 +9,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 dotenv.config();
 const app=express();
 app.use(cors({
-    origin:["http://localhost:5173","http://localhost:5174"]
+    origin:["http://mern-stackintern-qch5.vercel.app"]
 }));
 app.use(express.json());
 
